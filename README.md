@@ -19,7 +19,7 @@ npm run build
 
 ## Deploy
 
-Netlify reads `netlify.toml`: it runs `npm run build` and publishes `out/`. The contact form uses Netlify Forms. LeetCode and GitHub numbers in the Stats section are fetched at build time, with `data/stats-snapshot.json` as the fallback.
+Netlify reads `netlify.toml`: it runs `npm run build` and publishes `out/`. The contact form sends email through EmailJS (`lib/emailjs.ts`), using the same account as my-portfolio. LeetCode and GitHub numbers in the Stats section are fetched at build time, with `data/stats-snapshot.json` as the fallback.
 
 ## Notes
 
