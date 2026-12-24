@@ -12,7 +12,7 @@ const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: 
 
 const title = `${profile.name} | ${profile.role}`;
 const description =
-  "AI infrastructure and MLOps engineer: LLM inference with vLLM, GPU deployments on NVIDIA L4, H100, H200 and RTX PRO 6000, speech AI, FastAPI, Docker and CI/CD. Based in Patna, India, available to join immediately.";
+  "AI infrastructure and MLOps engineer: LLM inference with vLLM, GPU deployments on NVIDIA L4, H100, H200 and RTX PRO 6000, speech AI, FastAPI, Docker and CI/CD. Based in Patna, India, available to relocate and join immediately.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

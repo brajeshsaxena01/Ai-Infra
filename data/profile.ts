@@ -14,7 +14,7 @@ export const profile = {
   intro:
     "LLM inference with vLLM, GPU deployments from NVIDIA L4 to H200, speech AI, and the pipelines that test, secure and ship it all.",
   location: "Patna, Bihar, India",
-  availability: "Available to join immediately",
+  availability: "Available to relocate and join immediately",
   email: "brajeshbuzz@gmail.com",
   phone: "+91-8340762814",
   links: {

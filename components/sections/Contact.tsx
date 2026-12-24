@@ -23,7 +23,7 @@ export function Contact() {
               Have a model to <em>put in production?</em>
             </h2>
             <p className="mt-6 max-w-md text-lg text-muted">
-              I am based in {profile.location} and available to join immediately. The quickest way to reach me is email.
+              I am based in {profile.location} and available to relocate and join immediately. The quickest way to reach me is email.
             </p>
             <a
               href={`mailto:${profile.email}`}
